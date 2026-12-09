@@ -6,8 +6,9 @@ its work.
 
 - **Business:** [Coding Covered](https://codingcovered.com), fixed-price or hourly contract work
 - **Record on one page:** [codingcovered.com/record.html](https://codingcovered.com/record.html)
-- **Since 2021:** developer on a live direct-mail marketing platform: its Expo / React Native app (lead), React web
-  app, and Laravel and Java services on AWS
+- **Since 2021:** developer on a live direct-mail marketing platform. Started on its Expo / React Native app (still
+  the lead), took on the React web app, then the backend; since AI coding tools arrived, leading its rewrite from
+  PHP to Java
 - **Public project:** [Prove It](https://github.com/JHCover/prove-it), a Claude Code plugin that stops the AI from
   calling work done before anything has run
 - **Stack:** React, TypeScript, Expo / React Native, Java / Spring Boot, PHP / Laravel, AWS, MySQL, Playwright,
