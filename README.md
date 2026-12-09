@@ -13,6 +13,6 @@ its work.
 - **Stack:** React, TypeScript, Expo / React Native, Java / Spring Boot, PHP / Laravel, AWS, MySQL, Playwright,
   Claude Code, MCP servers
 
-Most of my client work is in private repositories. The older public repos here are from when I was learning.
+Most of my client work is in private repositories. [TobiiMagnifyingGlass](https://github.com/JHCover/TobiiMagnifyingGlass) is from before AI coding tools: a Windows magnifier in C++ that follows an eye tracker, written by hand in 2021.
 
 Contact: jared@codingcovered.com
